@@ -57,7 +57,3 @@ def in_tiep():
     tien_in = so_trang * GIA_TRANG
 
     return tien_in
-
-
-if __name__ == "__main__":
-    print("Hàng đợi in phòng máy")
