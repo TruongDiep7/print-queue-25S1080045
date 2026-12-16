@@ -39,7 +39,7 @@ def xem_hang_doi():
 
 
 # 3. In lệnh tiếp theo
-
+# 3. In lệnh tiếp theo
 def in_tiep():
     global giay_con
 
@@ -58,3 +58,7 @@ def in_tiep():
     tien_in = so_trang * GIA_TRANG
 
     return tien_in
+
+
+if __name__ == "__main__":
+    print("Hàng đợi in phòng máy")
