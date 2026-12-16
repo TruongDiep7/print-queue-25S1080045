@@ -39,21 +39,4 @@ def xem_hang_doi():
 
 
 # 3. In lệnh tiếp theo
-def in_tiep():
-    global giay_con
 
-    if len(hang_doi) == 0:
-        return -1
-
-    lenh = hang_doi[0]
-    so_trang = lenh["so_trang"]
-
-    if giay_con < so_trang:
-        return -1
-
-    hang_doi.pop(0)
-    giay_con -= so_trang
-
-    tien_in = so_trang * GIA_TRANG
-
-    return tien_in
